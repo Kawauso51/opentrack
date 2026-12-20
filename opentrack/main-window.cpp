@@ -60,6 +60,7 @@ main_window::main_window()
     adjustSize();
     setWindowFlag(Qt::MSWindowsFixedSizeDialogHint);
     setSizePolicy(QSizePolicy::Fixed, QSizePolicy::Fixed);
+    setFixedSize(sizeHint());
 
     init_profiles();
     init_buttons();
