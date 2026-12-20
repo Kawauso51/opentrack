@@ -35,6 +35,25 @@ struct settings : opts
     // Use magnetometer reports to stabilise yaw against drift
     value<bool> use_magnetometer = { b, "use-magnetometer", true };
 
+    // Magnetometer hard-iron offset in uT, subtracted before Fusion.
+    // Defaults are from an ellipsoid fit of a 45 s all-orientation capture
+    // on one XReal One unit (2026-12-20); recalibrate per unit/place.
+    value<double> mag_offset_x = { b, "mag-offset-x", 6.513597 };
+    value<double> mag_offset_y = { b, "mag-offset-y", -15.983551 };
+    value<double> mag_offset_z = { b, "mag-offset-z", -1.173798 };
+
+    // Magnetometer soft-iron correction matrix (row-major), applied after
+    // offset subtraction. Near identity; from the same ellipsoid fit.
+    value<double> mag_matrix_00 = { b, "mag-matrix-00", 1.003170 };
+    value<double> mag_matrix_01 = { b, "mag-matrix-01", -0.006190 };
+    value<double> mag_matrix_02 = { b, "mag-matrix-02", 0.005427 };
+    value<double> mag_matrix_10 = { b, "mag-matrix-10", -0.006190 };
+    value<double> mag_matrix_11 = { b, "mag-matrix-11", 0.978510 };
+    value<double> mag_matrix_12 = { b, "mag-matrix-12", -0.005687 };
+    value<double> mag_matrix_20 = { b, "mag-matrix-20", 0.005427 };
+    value<double> mag_matrix_21 = { b, "mag-matrix-21", -0.005687 };
+    value<double> mag_matrix_22 = { b, "mag-matrix-22", 1.019370 };
+
     // Expected packet header in hexadecimal string format, probably this may change in future firmware versions
     value<QString> header_value = { b, "header-value", "283600000080" };
 

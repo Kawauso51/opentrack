@@ -288,5 +288,15 @@ void XRealOneTracker::process_mag_packet(const XRealOneIMUFrame& frame)
     if (!std::isfinite(magnitude) || magnitude < 5.0f || magnitude > 200.0f)
         return;
 
-    magnetometer = { values[0], values[1], values[2] };
+    // Hard-iron offset subtraction, then soft-iron matrix correction,
+    // so Fusion receives a centred, near-spherical field vector.
+    const double dx = values[0] - s.mag_offset_x;
+    const double dy = values[1] - s.mag_offset_y;
+    const double dz = values[2] - s.mag_offset_z;
+
+    magnetometer = {
+        static_cast<float>(s.mag_matrix_00 * dx + s.mag_matrix_01 * dy + s.mag_matrix_02 * dz),
+        static_cast<float>(s.mag_matrix_10 * dx + s.mag_matrix_11 * dy + s.mag_matrix_12 * dz),
+        static_cast<float>(s.mag_matrix_20 * dx + s.mag_matrix_21 * dy + s.mag_matrix_22 * dz),
+    };
 }
