@@ -3,6 +3,7 @@ name: CMake
 on:
   - push
   - pull_request
+  - workflow_dispatch
 
 env:
   # Customize the CMake build type here (Release, Debug, RelWithDebInfo, etc.)
@@ -10,20 +11,12 @@ env:
 
 jobs:
   build:
-    # The CMake configure and build commands are platform agnostic and should work equally
-    # well on Windows or Mac.  You can convert this to a matrix build if you need
-    # cross-platform coverage.
-    # See: https://docs.github.com/en/free-pro-team@latest/actions/learn-github-actions/managing-complex-workflows#using-a-build-matrix
     runs-on: ${{ matrix.os }}
     strategy:
       fail-fast: false
       matrix:
-        os: [macos-latest, ubuntu-latest, windows-latest]
+        os: [windows-latest]
         include:
-        - os: macos-latest
-          cmake: cmake
-        - os: ubuntu-latest
-          cmake: cmake
         - os: windows-latest
           cmake: .\.github\workflows\build-windows.bat cmake
 
@@ -42,14 +35,6 @@ jobs:
 
     - uses: seanmiddleditch/gha-setup-ninja@master
 
-    - name: Install Linux Dependencies
-      run: |
-        sudo apt update
-        sudo apt install libproc2-dev libopencv-dev libopencv-dev wine64-tools
-        sudo apt install qt6-tools-dev qt6-serialport-dev qt6-base-private-dev
-        sudo apt install libusb-1.0-0-dev libsdl2-dev libonnxruntime-dev
-      if: matrix.os == 'ubuntu-latest'
-
     - name: Install opencv (Windows)
       uses: cvpkg/opencv-action@main
       with:
@@ -58,10 +43,6 @@ jobs:
         BUILD_SHARED_LIBS: 'OFF'
         BUILD_WITH_STATIC_CRT: 'OFF'
       if: matrix.os == 'windows-latest'
-
-    - name: Install opencv (macOS)
-      run: brew install opencv
-      if: matrix.os == 'macos-latest'
 
     - name: Install Qt
       uses: jurplel/install-qt-action@v4
@@ -79,8 +60,32 @@ jobs:
     - name: Build
       run: ${{matrix.cmake}} --build ${{github.workspace}}/build --config ${{env.BUILD_TYPE}} --target install
 
-#    - name: Upload build
-#      uses: actions/upload-artifact@v3
-#      with:
-#        name: buildoutput
-#        path: ${{github.workspace}}/build/
+    - name: Bundle Qt and VC++ runtime (Windows)
+      shell: pwsh
+      run: |
+        $install = "${{github.workspace}}/build/install"
+        if (-not (Test-Path "$install/opentrack.exe")) {
+          Get-ChildItem -Recurse $install | Select-Object -First 50 FullName
+          throw "opentrack.exe not found under build/install"
+        }
+        Copy-Item "$env:QT_ROOT_DIR/bin/*.dll" $install -Force
+        foreach ($plugin in @("platforms", "imageformats", "iconengines", "styles", "tls", "multimedia")) {
+          $src = "$env:QT_ROOT_DIR/plugins/$plugin"
+          if (Test-Path $src) {
+            New-Item -ItemType Directory -Force "$install/$plugin" | Out-Null
+            Copy-Item "$src/*.dll" "$install/$plugin/" -Force -ErrorAction SilentlyContinue
+          }
+        }
+        $crt = Get-ChildItem "C:\Program Files\Microsoft Visual Studio\*\*\VC\Redist\MSVC\*\x64\Microsoft.VC*.CRT\*.dll" -ErrorAction SilentlyContinue |
+          Sort-Object FullName | Select-Object -Last 20
+        if ($crt) { Copy-Item $crt.FullName $install -Force }
+        Get-ChildItem $install | Select-Object Name, Length
+      if: matrix.os == 'windows-latest'
+
+    - name: Upload build
+      uses: actions/upload-artifact@v4
+      with:
+        name: opentrack-windows-xreal
+        path: ${{github.workspace}}/build/install/
+        if-no-files-found: error
+      if: matrix.os == 'windows-latest'
