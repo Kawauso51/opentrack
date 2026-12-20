@@ -52,7 +52,9 @@ struct XRealOneIMUFrame
     float accel_z;
 
     // Offset 58-77: Additional sensor data (20 bytes)
-    // Might be magnetometer or second set of sensors
+    // In magnetometer frames (data_type all zero) the first 12 bytes are
+    // magnetometer x/y/z in uT, followed by temperature in deg C.
+    // In gyro/accel frames the first 12 bytes are a -3200 sentinel.
     uint8_t additional_sensor_data[20];
 
     // Offset 78-83: Data type indicator (6 bytes)

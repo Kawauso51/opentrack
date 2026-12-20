@@ -138,7 +138,7 @@ void XRealOneTracker::initialize_fusion_ahrs()
         .gain = 0.5f,
         .gyroscopeRange = 2000.0f, // TODO: verify gyroscope range for XReal One
         .accelerationRejection = 10.0f,
-        .magneticRejection = 0.0f,
+        .magneticRejection = 10.0f,
         .recoveryTriggerPeriod = AvgSampleRateHz / 10,
     };
     FusionAhrsSetSettings(&ahrs, &settings);
@@ -203,6 +203,10 @@ void XRealOneTracker::parse_packet(const QByteArray& packet)
     {
         process_ga_packet(frame);
     }
+    else
+    {
+        process_mag_packet(frame);
+    }
 }
 
 void XRealOneTracker::process_ga_packet(const XRealOneIMUFrame& frame)
@@ -248,8 +252,9 @@ void XRealOneTracker::process_ga_packet(const XRealOneIMUFrame& frame)
     last_timestamp_ns = frame.timestamp_ns;
 
     // Update gyroscope AHRS algorithm
-    const FusionVector NoMagnetometer = { 0.0f, 0.0f, 0.0f };
-    FusionAhrsUpdate(&ahrs, gyroscope, accelerometer, NoMagnetometer, dt);
+    const FusionVector mag = s.use_magnetometer ? magnetometer
+                                                : FusionVector{ 0.0f, 0.0f, 0.0f };
+    FusionAhrsUpdate(&ahrs, gyroscope, accelerometer, mag, dt);
 
     // Update internal Euler angles representation
     // NoMutex lock since we have 1 writer and 1 reader
@@ -269,3 +274,19 @@ void XRealOneTracker::data(double *data)
 }
 
 OPENTRACK_DECLARE_TRACKER(XRealOneTracker, XRealOneSettingsDialog, XRealOneMetadata)
+
+void XRealOneTracker::process_mag_packet(const XRealOneIMUFrame& frame)
+{
+    float values[3];
+    memcpy(values, frame.additional_sensor_data, sizeof(values));
+
+    // Reject sentinel / non-finite / implausible readings. Earth's field
+    // is roughly 25-65 uT; allow generous margin for local distortion.
+    const float magnitude = std::sqrt(values[0] * values[0] +
+                                      values[1] * values[1] +
+                                      values[2] * values[2]);
+    if (!std::isfinite(magnitude) || magnitude < 5.0f || magnitude > 200.0f)
+        return;
+
+    magnetometer = { values[0], values[1], values[2] };
+}

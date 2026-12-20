@@ -30,6 +30,7 @@ XRealOneSettingsDialog::XRealOneSettingsDialog()
     tie_setting(s.header_value, ui.lineEditHeaderValue);
     tie_setting(s.ga_marker_value, ui.lineEditDataTypeValue);
     tie_setting(s.use_fusion_offset, ui.checkBoxUseFusionOffset);
+    tie_setting(s.use_magnetometer, ui.checkBoxUseMagnetometer);
 }
 
 void XRealOneSettingsDialog::doOK()

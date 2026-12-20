@@ -32,6 +32,9 @@ struct settings : opts
     // Use Fusion Offset correction algorithm for gyroscope data
     value<bool> use_fusion_offset = { b, "use-fusion-offset", true };
 
+    // Use magnetometer reports to stabilise yaw against drift
+    value<bool> use_magnetometer = { b, "use-magnetometer", true };
+
     // Expected packet header in hexadecimal string format, probably this may change in future firmware versions
     value<QString> header_value = { b, "header-value", "283600000080" };
 
@@ -68,6 +71,9 @@ private:
     // Process XReal IMU Frame containing gyroscope and accelerometer data
     void process_ga_packet(const XRealOneIMUFrame& frame);
 
+    // Store magnetometer reading from a magnetometer frame
+    void process_mag_packet(const XRealOneIMUFrame& frame);
+
     // Initialize Fusion AHRS and Offset algorithms, reset state to default values
     // Called on before connect
     void initialize_fusion_ahrs();
@@ -97,6 +103,9 @@ private:
 
     // Last received packet timestamp
     uint64_t last_timestamp_ns = 0;
+
+    // Latest magnetometer reading in uT, zero until first mag frame
+    FusionVector magnetometer = { 0.0f, 0.0f, 0.0f };
 
     // Expected header and data type values, copied from default values in constructor
     // Updated from settings if changed
