@@ -60,7 +60,7 @@
     <name>XRealOneMetadata</name>
     <message>
         <source>XReal One Tracker (TCP)</source>
-        <translation>XReal Oneトラッカー (TCP)</translation>
+        <translation>XReal One Tracker (TCP)</translation>
     </message>
 </context>
 </TS>

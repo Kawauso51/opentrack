@@ -47,7 +47,7 @@ Don&apos;t roll or change position.</source>
     </message>
     <message>
         <source>Smoothing Alpha</source>
-        <translation>平滑化アルファ</translation>
+        <translation>Smoothing Alpha</translation>
     </message>
     <message>
         <source>Show</source>

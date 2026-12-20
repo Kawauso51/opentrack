@@ -9,7 +9,7 @@
     </message>
     <message>
         <source>Port</source>
-        <translation>ポート</translation>
+        <translation>Port</translation>
     </message>
     <message>
         <source>Add to axis</source>
@@ -17,7 +17,7 @@
     </message>
     <message>
         <source>yaw</source>
-        <translation>ヨー</translation>
+        <translation>yaw</translation>
     </message>
     <message>
         <source>0</source>
@@ -41,11 +41,11 @@
     </message>
     <message>
         <source>pitch</source>
-        <translation>ピッチ</translation>
+        <translation>pitch</translation>
     </message>
     <message>
         <source>roll</source>
-        <translation>ロール</translation>
+        <translation>roll</translation>
     </message>
 </context>
 <context>
@@ -59,7 +59,7 @@
     <name>udp_receiver_dll</name>
     <message>
         <source>UDP over network</source>
-        <translation>ネットワーク経由のUDP</translation>
+        <translation>UDP over network</translation>
     </message>
 </context>
 </TS>

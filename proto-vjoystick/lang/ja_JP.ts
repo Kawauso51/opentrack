@@ -57,14 +57,14 @@
     </message>
     <message>
         <source>Virtual joystick</source>
-        <translation>仮想ジョイスティック</translation>
+        <translation>Virtual joystick</translation>
     </message>
 </context>
 <context>
     <name>vjoystick_metadata</name>
     <message>
         <source>Joystick emulation -- vjoystick</source>
-        <translation>ジョイスティックエミュレーション -- vjoystick</translation>
+        <translation>Joystick emulation -- vjoystick</translation>
     </message>
 </context>
 </TS>

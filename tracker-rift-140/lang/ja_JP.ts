@@ -12,7 +12,7 @@
     <name>rift_140Dll</name>
     <message>
         <source>Oculus Rift runtime 1.4.0 -- HMD</source>
-        <translation>Oculus Riftランタイム 1.4.0 -- HMD</translation>
+        <translation>Oculus Rift runtime 1.4.0 -- HMD</translation>
     </message>
 </context>
 </TS>

@@ -13,7 +13,7 @@
     </message>
     <message>
         <source>Port</source>
-        <translation>ポート</translation>
+        <translation>Port</translation>
     </message>
 </context>
 <context>

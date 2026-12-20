@@ -5,14 +5,14 @@
     <name>tobii_metadata</name>
     <message>
         <source>Tobii Eye Tracker</source>
-        <translation>Tobii Eyeトラッカー</translation>
+        <translation>Tobii Eye Tracker</translation>
     </message>
 </context>
 <context>
     <name>tobii_ui</name>
     <message>
         <source>Tobii Eye Tracker</source>
-        <translation>Tobii Eyeトラッカー</translation>
+        <translation>Tobii Eye Tracker</translation>
     </message>
     <message>
         <source>Please make sure the Tobii Experience application is running and tracking is active.</source>

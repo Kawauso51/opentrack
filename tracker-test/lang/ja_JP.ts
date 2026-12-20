@@ -5,7 +5,7 @@
     <name>test_metadata</name>
     <message>
         <source>Test tracker</source>
-        <translation>テストトラッカー</translation>
+        <translation>Test tracker</translation>
     </message>
 </context>
 <context>

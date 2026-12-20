@@ -17,27 +17,27 @@
     </message>
     <message>
         <source>output yaw</source>
-        <translation>出力ヨー</translation>
+        <translation>output yaw</translation>
     </message>
     <message>
         <source>input yaw</source>
-        <translation>入力ヨー</translation>
+        <translation>input yaw</translation>
     </message>
     <message>
         <source>input pitch</source>
-        <translation>入力ピッチ</translation>
+        <translation>input pitch</translation>
     </message>
     <message>
         <source>input roll</source>
-        <translation>入力ロール</translation>
+        <translation>input roll</translation>
     </message>
     <message>
         <source>output pitch</source>
-        <translation>出力ピッチ</translation>
+        <translation>output pitch</translation>
     </message>
     <message>
         <source>output roll</source>
-        <translation>出力ロール</translation>
+        <translation>output roll</translation>
     </message>
     <message>
         <source>Add to axis</source>
@@ -45,7 +45,7 @@
     </message>
     <message>
         <source>yaw</source>
-        <translation>ヨー</translation>
+        <translation>yaw</translation>
     </message>
     <message>
         <source>0</source>
@@ -69,18 +69,18 @@
     </message>
     <message>
         <source>pitch</source>
-        <translation>ピッチ</translation>
+        <translation>pitch</translation>
     </message>
     <message>
         <source>roll</source>
-        <translation>ロール</translation>
+        <translation>roll</translation>
     </message>
 </context>
 <context>
     <name>meta_freepie</name>
     <message>
         <source>FreePIE UDP receiver</source>
-        <translation>FreePIE UDPレシーバー</translation>
+        <translation>FreePIE UDP receiver</translation>
     </message>
 </context>
 </TS>

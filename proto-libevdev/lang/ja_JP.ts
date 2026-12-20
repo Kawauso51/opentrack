@@ -24,14 +24,14 @@
     <name>evdev</name>
     <message>
         <source>Virtual joystick for Linux</source>
-        <translation>Linux向け仮想ジョイスティック</translation>
+        <translation>Virtual joystick for Linux</translation>
     </message>
 </context>
 <context>
     <name>evdevDll</name>
     <message>
         <source>libevdev joystick receiver</source>
-        <translation>libevdevジョイスティックレシーバー</translation>
+        <translation>libevdev joystick receiver</translation>
     </message>
 </context>
 </TS>

@@ -27,7 +27,7 @@ Keep your head in the same spot - only rotate, don&apos;t lean!</source>
     </message>
     <message>
         <source>Status:</source>
-        <translation>ステータス：</translation>
+        <translation>Status:</translation>
     </message>
     <message>
         <source>Ready to record</source>
@@ -59,7 +59,7 @@ Keep your head in the same spot - only rotate, don&apos;t lean!</source>
     </message>
     <message>
         <source>Start</source>
-        <translation>開始</translation>
+        <translation>Start</translation>
     </message>
     <message>
         <source>Finish</source>
@@ -115,7 +115,7 @@ Please try again, keeping your head in the same spot while rotating.</source>
     </message>
     <message>
         <source>Device</source>
-        <translation>デバイス</translation>
+        <translation>Device</translation>
     </message>
     <message>
         <source>Calibration</source>

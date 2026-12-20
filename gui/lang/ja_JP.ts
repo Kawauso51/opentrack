@@ -34,15 +34,15 @@ Press &quot;clear calibration&quot; to remove any calibration data pertaining to
     </message>
     <message>
         <source>Yaw</source>
-        <translation>ヨー</translation>
+        <translation>Yaw</translation>
     </message>
     <message>
         <source>Pitch</source>
-        <translation>ピッチ</translation>
+        <translation>Pitch</translation>
     </message>
     <message>
         <source>Roll</source>
-        <translation>ロール</translation>
+        <translation>Roll</translation>
     </message>
     <message>
         <source>Calibrate</source>
@@ -61,7 +61,7 @@ Press &quot;clear calibration&quot; to remove any calibration data pertaining to
     <name>keyboard_listener</name>
     <message>
         <source>Dialog</source>
-        <translation>ダイアログ</translation>
+        <translation>Dialog</translation>
     </message>
     <message>
         <source>Press a key or close this window to remove the keybinding.</source>
@@ -76,7 +76,7 @@ Press &quot;clear calibration&quot; to remove any calibration data pertaining to
     </message>
     <message>
         <source>Yaw</source>
-        <translation>ヨー</translation>
+        <translation>Yaw</translation>
     </message>
     <message>
         <source>Max input</source>
@@ -88,7 +88,7 @@ Press &quot;clear calibration&quot; to remove any calibration data pertaining to
     </message>
     <message>
         <source>Pitch</source>
-        <translation>ピッチ</translation>
+        <translation>Pitch</translation>
     </message>
     <message>
         <source>Max output</source>
@@ -104,7 +104,7 @@ Press &quot;clear calibration&quot; to remove any calibration data pertaining to
     </message>
     <message>
         <source>Roll</source>
-        <translation>ロール</translation>
+        <translation>Roll</translation>
     </message>
     <message>
         <source>X</source>
@@ -131,7 +131,7 @@ Press &quot;clear calibration&quot; to remove any calibration data pertaining to
     <name>options_dialog</name>
     <message>
         <source>Options</source>
-        <translation>オプション</translation>
+        <translation>Options</translation>
     </message>
     <message>
         <source>Shortcuts</source>
@@ -147,7 +147,7 @@ Press &quot;clear calibration&quot; to remove any calibration data pertaining to
     </message>
     <message>
         <source>Center</source>
-        <translation>センタリング</translation>
+        <translation>Center</translation>
     </message>
     <message>
         <source>Bind</source>
@@ -167,7 +167,7 @@ Press &quot;clear calibration&quot; to remove any calibration data pertaining to
     </message>
     <message>
         <source>Zero</source>
-        <translation>ゼロ</translation>
+        <translation>Zero</translation>
     </message>
     <message>
         <source>Freeze the position returned by the tracker while this mode is active.</source>
@@ -175,7 +175,7 @@ Press &quot;clear calibration&quot; to remove any calibration data pertaining to
     </message>
     <message>
         <source>Toggle</source>
-        <translation>トグル</translation>
+        <translation>Toggle</translation>
     </message>
     <message>
         <source>Zero while held</source>
@@ -211,7 +211,7 @@ Press &quot;clear calibration&quot; to remove any calibration data pertaining to
     </message>
     <message>
         <source>Point</source>
-        <translation>ポイント</translation>
+        <translation>Point</translation>
     </message>
     <message>
         <source>Wireless VR 360</source>
@@ -235,7 +235,7 @@ Press &quot;clear calibration&quot; to remove any calibration data pertaining to
     </message>
     <message>
         <source>Output</source>
-        <translation>出力</translation>
+        <translation>Output</translation>
     </message>
     <message>
         <source>Axis assignment</source>
@@ -243,7 +243,7 @@ Press &quot;clear calibration&quot; to remove any calibration data pertaining to
     </message>
     <message>
         <source>Pitch</source>
-        <translation>ピッチ</translation>
+        <translation>Pitch</translation>
     </message>
     <message>
         <source>X</source>
@@ -259,11 +259,11 @@ Press &quot;clear calibration&quot; to remove any calibration data pertaining to
     </message>
     <message>
         <source>Yaw</source>
-        <translation>ヨー</translation>
+        <translation>Yaw</translation>
     </message>
     <message>
         <source>Roll</source>
-        <translation>ロール</translation>
+        <translation>Roll</translation>
     </message>
     <message>
         <source>Relative translation only</source>
@@ -403,11 +403,11 @@ Press &quot;clear calibration&quot; to remove any calibration data pertaining to
     </message>
     <message>
         <source>Tracker</source>
-        <translation>トラッカー</translation>
+        <translation>Tracker</translation>
     </message>
     <message>
         <source>Filter</source>
-        <translation>フィルター</translation>
+        <translation>Filter</translation>
     </message>
     <message>
         <source>Gamepad button %1</source>
@@ -454,7 +454,7 @@ Press &quot;clear calibration&quot; to remove any calibration data pertaining to
     </message>
     <message>
         <source>Profile</source>
-        <translation>プロファイル</translation>
+        <translation>Profile</translation>
     </message>
     <message>
         <source>+</source>

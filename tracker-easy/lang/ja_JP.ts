@@ -12,15 +12,15 @@
     <name>UICPTClientControls</name>
     <message>
         <source>Easy Tracker Settings</source>
-        <translation>Easy Tracker設定</translation>
+        <translation>Easy Tracker Settings</translation>
     </message>
     <message>
         <source>Tracker</source>
-        <translation>トラッカー</translation>
+        <translation>Tracker</translation>
     </message>
     <message>
         <source>Camera</source>
-        <translation>カメラ</translation>
+        <translation>Camera</translation>
     </message>
     <message>
         <source>Desired capture framerate</source>
@@ -56,7 +56,7 @@
     </message>
     <message>
         <source>Device</source>
-        <translation>デバイス</translation>
+        <translation>Device</translation>
     </message>
     <message>
         <source>Desired capture height</source>
@@ -76,7 +76,7 @@
     </message>
     <message>
         <source>Settings</source>
-        <translation>設定</translation>
+        <translation>Settings</translation>
     </message>
     <message>
         <source>Debug (full size preview)</source>
@@ -160,7 +160,7 @@
     </message>
     <message>
         <source>Model</source>
-        <translation>モデル</translation>
+        <translation>Model</translation>
     </message>
     <message>
         <source>Model type:</source>

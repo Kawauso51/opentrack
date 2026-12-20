@@ -5,7 +5,7 @@
     <name>UICdialog_nm</name>
     <message>
         <source>Dialog</source>
-        <translation>ダイアログ</translation>
+        <translation>Dialog</translation>
     </message>
     <message>
         <source>Responsiveness</source>

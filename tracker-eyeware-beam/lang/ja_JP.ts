@@ -5,7 +5,7 @@
     <name>eyeware_beam_dialog</name>
     <message>
         <source>Beam game camera (recommended)</source>
-        <translation>Beamゲームカメラ（推奨）</translation>
+        <translation>Beam game camera (recommended)</translation>
     </message>
     <message>
         <source>Raw head pose</source>

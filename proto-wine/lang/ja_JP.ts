@@ -64,7 +64,7 @@
     </message>
     <message>
         <source>Protocol</source>
-        <translation>プロトコル</translation>
+        <translation>Protocol</translation>
     </message>
     <message>
         <source>Freetrack</source>

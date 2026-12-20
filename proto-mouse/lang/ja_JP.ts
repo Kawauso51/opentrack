@@ -5,7 +5,7 @@
     <name>UI_mouse</name>
     <message>
         <source>Mouse protocol</source>
-        <translation>マウスプロトコル</translation>
+        <translation>Mouse protocol</translation>
     </message>
     <message>
         <source>X axis</source>
@@ -29,15 +29,15 @@
     </message>
     <message>
         <source>Yaw</source>
-        <translation>ヨー</translation>
+        <translation>Yaw</translation>
     </message>
     <message>
         <source>Pitch</source>
-        <translation>ピッチ</translation>
+        <translation>Pitch</translation>
     </message>
     <message>
         <source>Roll</source>
-        <translation>ロール</translation>
+        <translation>Roll</translation>
     </message>
     <message>
         <source>Sensitivity</source>
@@ -64,14 +64,14 @@
     <name>mouse</name>
     <message>
         <source>Mouse tracker</source>
-        <translation>マウストラッカー</translation>
+        <translation>Mouse tracker</translation>
     </message>
 </context>
 <context>
     <name>mouseDll</name>
     <message>
         <source>mouse emulation</source>
-        <translation>マウスエミュレーション</translation>
+        <translation>mouse emulation</translation>
     </message>
 </context>
 </TS>

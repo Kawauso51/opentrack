@@ -24,7 +24,7 @@
     </message>
     <message>
         <source>Pitch</source>
-        <translation>ピッチ</translation>
+        <translation>Pitch</translation>
     </message>
     <message>
         <source>Y</source>
@@ -36,11 +36,11 @@
     </message>
     <message>
         <source>Roll</source>
-        <translation>ロール</translation>
+        <translation>Roll</translation>
     </message>
     <message>
         <source>Yaw</source>
-        <translation>ヨー</translation>
+        <translation>Yaw</translation>
     </message>
     <message>
         <source>Game data</source>
@@ -48,31 +48,31 @@
     </message>
     <message>
         <source>Profile</source>
-        <translation>プロファイル</translation>
+        <translation>Profile</translation>
     </message>
     <message>
         <source>Options</source>
-        <translation>オプション</translation>
+        <translation>Options</translation>
     </message>
     <message>
         <source>Mapping</source>
-        <translation>マッピング</translation>
+        <translation>Mapping</translation>
     </message>
     <message>
         <source>Tracking</source>
-        <translation>トラッキング</translation>
+        <translation>Tracking</translation>
     </message>
     <message>
         <source>Start</source>
-        <translation>開始</translation>
+        <translation>Start</translation>
     </message>
     <message>
         <source>Stop</source>
-        <translation>停止</translation>
+        <translation>Stop</translation>
     </message>
     <message>
         <source>Input</source>
-        <translation>入力</translation>
+        <translation>Input</translation>
     </message>
     <message>
         <source>🔨</source>
@@ -80,11 +80,11 @@
     </message>
     <message>
         <source>Output</source>
-        <translation>出力</translation>
+        <translation>Output</translation>
     </message>
     <message>
         <source>Filter</source>
-        <translation>フィルター</translation>
+        <translation>Filter</translation>
     </message>
     <message>
         <source>Create new empty config</source>
@@ -108,11 +108,11 @@
     </message>
     <message>
         <source>Show the Octopus</source>
-        <translation>タコを表示</translation>
+        <translation>Show the Octopus</translation>
     </message>
     <message>
         <source>Hide the Octopus</source>
-        <translation>タコを非表示</translation>
+        <translation>Hide the Octopus</translation>
     </message>
     <message>
         <source>Tracker settings</source>
@@ -128,7 +128,7 @@
     </message>
     <message>
         <source>Mappings</source>
-        <translation>マッピング</translation>
+        <translation>Mappings</translation>
     </message>
     <message>
         <source>Exit</source>
@@ -136,7 +136,7 @@
     </message>
     <message>
         <source>The Octopus is sad</source>
-        <translation>タコは悲しんでいます</translation>
+        <translation>The Octopus is sad</translation>
     </message>
     <message>
         <source>Check permissions for your .ini directory:

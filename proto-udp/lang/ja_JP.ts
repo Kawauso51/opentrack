@@ -13,7 +13,7 @@
     </message>
     <message>
         <source>Port</source>
-        <translation>ポート</translation>
+        <translation>Port</translation>
     </message>
 </context>
 <context>
@@ -24,14 +24,14 @@
     </message>
     <message>
         <source>UDP over network</source>
-        <translation>ネットワーク経由のUDP</translation>
+        <translation>UDP over network</translation>
     </message>
 </context>
 <context>
     <name>udp_sender_dll</name>
     <message>
         <source>UDP over network</source>
-        <translation>ネットワーク経由のUDP</translation>
+        <translation>UDP over network</translation>
     </message>
 </context>
 </TS>

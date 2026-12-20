@@ -17,7 +17,7 @@
     </message>
     <message>
         <source>Zero</source>
-        <translation>ゼロ</translation>
+        <translation>Zero</translation>
     </message>
     <message>
         <source>Reset</source>
@@ -49,7 +49,7 @@
     </message>
     <message>
         <source>Pitch:</source>
-        <translation>ピッチ:</translation>
+        <translation>Pitch:</translation>
     </message>
     <message>
         <source>Enable</source>
@@ -57,7 +57,7 @@
     </message>
     <message>
         <source>Yaw:</source>
-        <translation>ヨー:</translation>
+        <translation>Yaw:</translation>
     </message>
     <message>
         <source>Invert</source>
@@ -89,7 +89,7 @@
     </message>
     <message>
         <source>Roll:</source>
-        <translation>ロール:</translation>
+        <translation>Roll:</translation>
     </message>
     <message>
         <source>Z:</source>
@@ -101,7 +101,7 @@
     </message>
     <message>
         <source>Status</source>
-        <translation>ステータス</translation>
+        <translation>Status</translation>
     </message>
     <message>
         <source>Trame per seconde</source>
@@ -117,7 +117,7 @@
     </message>
     <message>
         <source>HAT STOPPED</source>
-        <translation>HAT 停止中</translation>
+        <translation>HAT STOPPED</translation>
     </message>
     <message>
         <source>Command</source>
@@ -133,7 +133,7 @@
     </message>
     <message>
         <source>Start</source>
-        <translation>開始</translation>
+        <translation>Start</translation>
     </message>
     <message>
         <source>Command for Start send sequence</source>
@@ -149,11 +149,11 @@
     </message>
     <message>
         <source>Center</source>
-        <translation>センター</translation>
+        <translation>Center</translation>
     </message>
     <message>
         <source>Stop</source>
-        <translation>停止</translation>
+        <translation>Stop</translation>
     </message>
     <message>
         <source>Command for read Center  Gyro arduino</source>
@@ -304,11 +304,11 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>HAT START</source>
-        <translation>HAT 開始</translation>
+        <translation>HAT START</translation>
     </message>
     <message>
         <source>HAT STOPPED</source>
-        <translation>HAT 停止中</translation>
+        <translation>HAT STOPPED</translation>
     </message>
 </context>
 <context>

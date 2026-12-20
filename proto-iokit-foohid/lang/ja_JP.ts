@@ -14,7 +14,7 @@
     <message>
         <location filename="../iokitprotocol.h" line="+32"/>
         <source>Virtual joystick</source>
-        <translation>仮想ジョイスティック</translation>
+        <translation>Virtual joystick</translation>
     </message>
     <message>
         <location filename="../foohidjoystick.cpp" line="+54"/>

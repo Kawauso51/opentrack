@@ -9,7 +9,7 @@
     </message>
     <message>
         <source>EMA Min/Max Range</source>
-        <translation>EMA最小／最大範囲</translation>
+        <translation>EMA Min/Max Range</translation>
     </message>
     <message>
         <source>Min 0.5% / Max 2.0%</source>
@@ -25,11 +25,11 @@
     </message>
     <message>
         <source>Hydra / NGC Controls</source>
-        <translation>Hydra / NGCコントロール</translation>
+        <translation>Hydra / NGC Controls</translation>
     </message>
     <message>
         <source>Brownian Head Gain</source>
-        <translation>Brownianヘッドゲイン</translation>
+        <translation>Brownian Head Gain</translation>
     </message>
     <message>
         <source>1.00x</source>
@@ -37,7 +37,7 @@
     </message>
     <message>
         <source>Adaptive Threshold Lift</source>
-        <translation>Adaptiveしきい値リフト</translation>
+        <translation>Adaptive Threshold Lift</translation>
     </message>
     <message>
         <source>15.0%</source>
@@ -45,11 +45,11 @@
     </message>
     <message>
         <source>Predictive Head Gain</source>
-        <translation>Predictiveヘッドゲイン</translation>
+        <translation>Predictive Head Gain</translation>
     </message>
     <message>
         <source>MTM Shoulder Base</source>
-        <translation>MTMショルダーベース</translation>
+        <translation>MTM Shoulder Base</translation>
     </message>
     <message>
         <source>50.0%</source>
@@ -57,7 +57,7 @@
     </message>
     <message>
         <source>NGC Kappa</source>
-        <translation>NGCカッパ</translation>
+        <translation>NGC Kappa</translation>
     </message>
     <message>
         <source>0.078</source>
@@ -65,7 +65,7 @@
     </message>
     <message>
         <source>NGC Nominal Z</source>
-        <translation>NGC公称Z</translation>
+        <translation>NGC Nominal Z</translation>
     </message>
     <message>
         <source>0.85m</source>
@@ -73,7 +73,7 @@
     </message>
     <message>
         <source>Core EMA Controls</source>
-        <translation>コアEMAコントロール</translation>
+        <translation>Core EMA Controls</translation>
     </message>
     <message>
         <source>Rotation Min</source>
@@ -173,7 +173,7 @@
     </message>
     <message>
         <source>Status:</source>
-        <translation>ステータス:</translation>
+        <translation>Status:</translation>
     </message>
     <message>
         <source>Rotation brownian raw/filtered/delta/damped:</source>

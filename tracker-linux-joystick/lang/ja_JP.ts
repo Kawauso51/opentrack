@@ -9,11 +9,11 @@
     </message>
     <message>
         <source>Device</source>
-        <translation>デバイス</translation>
+        <translation>Device</translation>
     </message>
     <message>
         <source>Mapping</source>
-        <translation>マッピング</translation>
+        <translation>Mapping</translation>
     </message>
     <message>
         <source>Disabled</source>
@@ -65,22 +65,22 @@
     </message>
     <message>
         <source>Yaw</source>
-        <translation>ヨー</translation>
+        <translation>Yaw</translation>
     </message>
     <message>
         <source>Pitch</source>
-        <translation>ピッチ</translation>
+        <translation>Pitch</translation>
     </message>
     <message>
         <source>Roll</source>
-        <translation>ロール</translation>
+        <translation>Roll</translation>
     </message>
 </context>
 <context>
     <name>joystickDll</name>
     <message>
         <source>Linux Joystick input</source>
-        <translation>Linuxジョイスティック入力</translation>
+        <translation>Linux Joystick input</translation>
     </message>
 </context>
 </TS>

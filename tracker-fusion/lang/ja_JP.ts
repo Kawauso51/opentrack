@@ -19,7 +19,7 @@
     <name>fusion_tracker</name>
     <message>
         <source>Fusion tracker</source>
-        <translation>Fusionトラッカー</translation>
+        <translation>Fusion tracker</translation>
     </message>
     <message>
         <source>Trackers not selected.</source>

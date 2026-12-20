@@ -9,7 +9,7 @@
     </message>
     <message>
         <source>Camera</source>
-        <translation>カメラ</translation>
+        <translation>Camera</translation>
     </message>
     <message>
         <source>Exposure</source>
@@ -17,7 +17,7 @@
     </message>
     <message>
         <source>Model</source>
-        <translation>モデル</translation>
+        <translation>Model</translation>
     </message>
     <message>
         <source>Type</source>
@@ -37,7 +37,7 @@
     </message>
     <message>
         <source>Tracking</source>
-        <translation>トラッキング</translation>
+        <translation>Tracking</translation>
     </message>
     <message>
         <source>Limit</source>
@@ -49,11 +49,11 @@
     </message>
     <message>
         <source>Point filter</source>
-        <translation>ポイントフィルター</translation>
+        <translation>Point filter</translation>
     </message>
     <message>
         <source>Status</source>
-        <translation>ステータス</translation>
+        <translation>Status</translation>
     </message>
     <message>
         <source>Raw data</source>
@@ -69,11 +69,11 @@
     </message>
     <message>
         <source>Yaw</source>
-        <translation>ヨー</translation>
+        <translation>Yaw</translation>
     </message>
     <message>
         <source>Roll</source>
-        <translation>ロール</translation>
+        <translation>Roll</translation>
     </message>
     <message>
         <source>Y</source>
@@ -85,7 +85,7 @@
     </message>
     <message>
         <source>Pitch</source>
-        <translation>ピッチ</translation>
+        <translation>Pitch</translation>
     </message>
     <message>
         <source>Cap</source>
@@ -148,7 +148,7 @@
     <name>trackhat_module</name>
     <message>
         <source>TrackHat v1 Sensor</source>
-        <translation>TrackHat v1センサー</translation>
+        <translation>TrackHat v1 Sensor</translation>
     </message>
 </context>
 </TS>

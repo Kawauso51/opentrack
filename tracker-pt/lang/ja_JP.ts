@@ -9,7 +9,7 @@
     </message>
     <message>
         <source>Camera</source>
-        <translation>カメラ</translation>
+        <translation>Camera</translation>
     </message>
     <message>
         <source>Camera settings</source>
@@ -81,7 +81,7 @@
     </message>
     <message>
         <source>Device</source>
-        <translation>デバイス</translation>
+        <translation>Device</translation>
     </message>
     <message>
         <source>Height</source>
@@ -201,7 +201,7 @@
     </message>
     <message>
         <source>Model</source>
-        <translation>モデル</translation>
+        <translation>Model</translation>
     </message>
     <message>
         <source>Clip</source>
@@ -271,11 +271,11 @@ Don&apos;t roll or change position.</source>
     </message>
     <message>
         <source>Filter</source>
-        <translation>フィルター</translation>
+        <translation>Filter</translation>
     </message>
     <message>
         <source>Point filter</source>
-        <translation>ポイントフィルター</translation>
+        <translation>Point filter</translation>
     </message>
     <message>
         <source>Limit</source>
@@ -303,7 +303,7 @@ Don&apos;t roll or change position.</source>
     </message>
     <message>
         <source>Status</source>
-        <translation>ステータス</translation>
+        <translation>Status</translation>
     </message>
     <message>
         <source>Extracted Points:</source>

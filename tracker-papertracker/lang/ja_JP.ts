@@ -165,7 +165,7 @@
     </message>
     <message>
         <source>Camera</source>
-        <translation>カメラ</translation>
+        <translation>Camera</translation>
     </message>
     <message>
         <source>Width</source>
@@ -217,7 +217,7 @@
     </message>
     <message>
         <source>[status]</source>
-        <translation>[ステータス]</translation>
+        <translation>[status]</translation>
     </message>
 </context>
 </TS>
