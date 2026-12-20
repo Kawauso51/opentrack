@@ -60,7 +60,8 @@ main_window::main_window()
     adjustSize();
     setWindowFlag(Qt::MSWindowsFixedSizeDialogHint);
     setSizePolicy(QSizePolicy::Fixed, QSizePolicy::Fixed);
-    setFixedSize(sizeHint());
+    fixed_window_size = sizeHint();
+    setFixedSize(fixed_window_size);
 
     init_profiles();
     init_buttons();
@@ -1026,6 +1027,19 @@ void main_window::changeEvent(QEvent* e)
 bool main_window::event(QEvent* event)
 {
     using t = QEvent::Type;
+
+    // The window is fixed-size by design, but display configuration
+    // changes (e.g. a headset waking from suspend) can make the
+    // platform resize it anyway, accumulating growth. Restore the
+    // intended logical size whenever that happens.
+    if (event->type() == t::Resize && fixed_window_size.isValid() &&
+        size() != fixed_window_size)
+    {
+        QTimer::singleShot(0, this, [this] {
+            if (size() != fixed_window_size)
+                resize(fixed_window_size);
+        });
+    }
 
     if (work)
     {

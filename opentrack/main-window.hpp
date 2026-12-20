@@ -84,6 +84,7 @@ class main_window final : public QMainWindow, private State
             menu_action_mappings { &tray_menu };
 
     bool exiting_already { false };
+    QSize fixed_window_size;
 
     qt_signal<void> start_tracker { this, &main_window::start_tracker_, Qt::QueuedConnection };
     qt_signal<void> stop_tracker { this, &main_window::stop_tracker_, Qt::QueuedConnection };
